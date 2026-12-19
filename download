@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Matplotlib cache
+.mplcache/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
+~$*.csv
+
+# Environment & secrets
+.env
+.streamlit/secrets.toml
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
